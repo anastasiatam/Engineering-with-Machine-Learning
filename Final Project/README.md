@@ -38,10 +38,10 @@ Random Forest, and a Neural Network—were developed and compared across two tas
 > **Note on dependencies & reproducibility:** A `requirements.txt` file is not needed or included—the notebooks run in Google Colab using its built-in libraries. Random seeds are set where needed across splits and models to keep results reproducible.
 > 
 1. **Have the dataset ready on your computer**  
-   Download a copy of the AI4I 2020 dataset file on your computer so you can select it when prompted during execution.
+   From 'data/' folder, download a copy of the AI4I 2020 dataset file on your computer so you can select it when prompted during execution.
 
 2. **Open and run the notebooks in order (`00` through `06`)**  
-   Open each notebook from `notebooks/` in Google Colab and run the cells in order from first to last:
+   Open each notebook from `notebooks/` folder and run the cells in order from first to last:
    - `00_data_visualization`
    - `01_data_preprocessing`
    - `02_logisitc regression`
