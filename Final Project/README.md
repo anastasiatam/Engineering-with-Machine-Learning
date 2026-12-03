@@ -14,7 +14,7 @@ Random Forest, and a Neural Network—were developed and compared across two tas
 2. Identifying specific failure modes (`HDF`, `PWF`, `OSF`).
 
 ## Dataset(s) Used
-- **Dataset:** AI4I 2020 Predictive Maintenance Dataset (10,000 datapoints).
+- AI4I 2020 Predictive Maintenance Dataset (10,000 datapoints).
 
 ## Model / Method Overview
 - **Workflow Modules:**
