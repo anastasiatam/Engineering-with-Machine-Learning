@@ -1,0 +1,13 @@
+Model,Failure Mode,Support,F1
+Logistic Regression,HDF,29,0.5
+Logistic Regression,PWF,13,0.4561
+Logistic Regression,OSF,16,0.6531
+SVM,HDF,29,0.6042
+SVM,PWF,13,0.7222
+SVM,OSF,16,0.6977
+Random Forest,HDF,29,0.931
+Random Forest,PWF,13,0.96
+Random Forest,OSF,16,0.9677
+Keras Neural Network,HDF,29,0.8966
+Keras Neural Network,PWF,13,0.9231
+Keras Neural Network,OSF,16,0.8387

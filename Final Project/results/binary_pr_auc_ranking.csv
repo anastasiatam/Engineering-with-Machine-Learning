@@ -1,0 +1,5 @@
+rank,model,pr_auc,pr_auc_rounded
+1,Random Forest,0.8685990309677573,0.8686
+2,Keras Neural Network,0.6926262857030807,0.6926
+3,SVM,0.6088631479826291,0.6089
+4,Logistic Regression,0.43373520108595,0.4337

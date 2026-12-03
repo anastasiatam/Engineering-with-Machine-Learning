@@ -1,0 +1,5 @@
+Model,Num Features,ROC-AUC,PR-AUC,Failure Recall,Failure Precision,Failure F1,Mode Macro F1
+Logistic Regression,8,0.9393,0.4337,0.8824,0.178,0.2963,0.5364
+SVM,8,0.9723,0.6089,0.9265,0.3119,0.4667,0.6747
+Random Forest,8,0.9684,0.8686,0.7353,0.9615,0.8333,0.9529
+Keras Neural Network,8,0.9491,0.6926,0.7941,0.4252,0.5538,0.8861

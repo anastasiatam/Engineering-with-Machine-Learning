@@ -1,0 +1,6 @@
+,HDF,PWF,OSF,Macro F1
+Logistic Regression,0.5,0.4561,0.6531,0.5364
+SVM,0.6042,0.7222,0.6977,0.6747
+Random Forest,0.931,0.96,0.9677,0.9529
+Keras Neural Network,0.8966,0.9231,0.8387,0.8861
+Test Support,29.0,13.0,16.0,
