@@ -35,6 +35,8 @@ Random Forest, and a Neural Network—were developed and compared across two tas
 
 ## Instructions to Run the Code
 
+> **Note on dependencies & reproducibility:** A `requirements.txt` file is not needed or included—the notebooks run in Google Colab using its built-in libraries. Random seeds are set where needed across splits and models to keep results reproducible.
+> 
 1. **Have the dataset ready on your computer**  
    Download a copy of the AI4I 2020 dataset file on your computer so you can select it when prompted during execution.
 
