@@ -1,4 +1,4 @@
-# Predictive Maintenance & Failure Mode Classification Using AI4I 2020
+# Machine Learning for Predictive Maintenance: Machine-Failure Prediction
 
 **Author:** Anastasia Tam
 
